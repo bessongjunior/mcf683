@@ -1,0 +1,16 @@
+tokeniser,group,build vocabulary,vocabulary,OOV %,pieces per word
+whitespace,mostly French,1030,139,31.96,1.0
+whitespace,mostly English,1030,135,21.24,1.0
+whitespace,mostly Pidgin,1030,113,12.57,1.0
+whitespace,mixed,1030,144,12.89,1.0
+whitespace,all,1030,432,19.69,1.0
+CamemBERT,mostly French,1026,150,28.05,1.14
+CamemBERT,mostly English,1026,181,9.18,1.58
+CamemBERT,mostly Pidgin,1026,156,4.55,1.61
+CamemBERT,mixed,1026,175,10.11,1.38
+CamemBERT,all,1026,485,11.9,1.43
+XLM-R,mostly French,1088,178,26.4,1.29
+XLM-R,mostly English,1088,145,17.21,1.11
+XLM-R,mostly Pidgin,1088,126,9.3,1.13
+XLM-R,mixed,1088,163,10.5,1.13
+XLM-R,all,1088,485,16.24,1.16

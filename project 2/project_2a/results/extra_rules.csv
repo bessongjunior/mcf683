@@ -1,4 +1,6 @@
-,OOV %
-no extra rule,22.11
-spelling variants,22.11
-split elisions,20.7
+,mostly French,mostly English,mostly Pidgin,mixed,all
+clean only,31.96,21.24,12.57,12.89,19.69
+split elisions,30.5,21.24,12.57,12.76,19.36
+remove accents,31.09,21.24,12.57,12.37,19.33
+Pidgin rule,31.96,21.24,12.57,12.89,19.69
+all three,29.65,21.24,12.57,12.24,19.0

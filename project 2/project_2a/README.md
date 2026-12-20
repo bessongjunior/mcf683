@@ -7,40 +7,40 @@ A Yaoundé agency follows comments that mix French, English and Pidgin in one se
 A cleaning function, three tokenisers, and unknown-word rates broken down by language mix.
 
 ## Steps
-1. Collect about 500 comments and mask identifiers.
+1. Collect or write about 500 comments, with no names or numbers.
 2. Tag each comment by language mix.
-3. Write clean() rule by rule.
+3. Write `clean()` rule by rule.
 4. Tokenise with whitespace, a French and a multilingual tokeniser.
-5. Measure vocabulary and OOV on 100 held-out comments.
-6. Explain the words that break worst.
+5. Measure vocabulary size and OOV on 100 held-out comments, for each group.
+6. Try rules for mixing and Pidgin, and explain the words that break worst.
 
 ## Data
-Public comments from the Hugging Face dataset `Cmr237/camfranglais-corpus-cpt`. It states no licence, so use it for coursework only and do not republish it. The handbook asks for hand tags: check `bucket` and write corrections in `bucket_checked`.
+`data/comments.csv` holds 500 comments written for this coursework, modelled on social media comments, 125 in each of
+four groups. `language_mix` is the mix each comment was written in.
 
 ## Files
 | Path | Content |
 |---|---|
 | `2A_cleaning_code_switched_text.ipynb` | Code and results |
-| `prepare_data.py` | Rebuilds the dataset |
-| `data/` | Dataset |
-| `results/` | Tables and figures |
+| `data/comments.csv` | Dataset |
+| `results/` | Tables |
 | `report/` | Report with failure cases (Word and PDF) |
 
 ## How to run
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-# the data is already in data/; run `python prepare_data.py` only if it is missing
 jupyter lab 2A_cleaning_code_switched_text.ipynb
 ```
+The first run downloads the two tokenisers.
 
 ## Advantages
-- Cleaning is transparent and easy to adjust.
-- Subword tokenisers never meet an unknown word.
+- Cleaning is transparent and each rule can be checked.
+- Three tokenisers are compared in the same way.
 
 ## Disadvantages
-- Word lists cannot tag every comment correctly.
-- Local slang is still split into meaningless pieces.
+- Written comments vary less than real ones.
+- Each held-out group is small.
 
 ## Demo (10 minutes)
-Show the language counts, clean a comment live, the OOV table, then the three failure cases.
+The four groups, cleaning a typed comment, the unknown-word table, the extra rules, the three failure cases.

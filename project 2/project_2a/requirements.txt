@@ -1,15 +1,7 @@
---extra-index-url https://download.pytorch.org/whl/cpu
-datasets==5.2.0
-gensim==4.4.0
 ipykernel==7.4.0
-jupyterlab==4.6.7
-matplotlib==3.11.2
-numpy==2.5.5
+jupyterlab==4.7.0
 pandas==3.1.2
-protobuf==7.37.0
-scikit-learn==1.10.0
-scipy==1.18.1
+protobuf==7.37.1
 sentencepiece==0.2.3
 tokenizers==0.23.3
-torch==2.15.0+cpu
 transformers==5.27.1
