@@ -1,0 +1,5 @@
+model,validation macro F1
+bow + naive bayes,0.7335869955447264
+bow + logistic regression,0.7292542016806722
+tfidf + naive bayes,0.7017536631922988
+tfidf + logistic regression,0.7652054039150813

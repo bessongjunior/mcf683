@@ -1,0 +1,4 @@
+language,test messages,accuracy,macro F1
+english,34,0.706,0.618
+french,34,0.794,0.788
+pidgin,22,0.591,0.548

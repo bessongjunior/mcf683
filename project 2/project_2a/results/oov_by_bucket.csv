@@ -1,0 +1,10 @@
+tokeniser,bucket,comments,vocabulary,OOV %,pieces per word
+whitespace,mixed,7,1753,26.56,1.0
+whitespace,mostly French,93,1753,21.9,1.0
+whitespace,all,100,1753,22.11,1.0
+CamemBERT,mixed,7,1791,0.0,1.64
+CamemBERT,mostly French,93,1791,0.0,1.4
+CamemBERT,all,100,1791,0.0,1.41
+XLM-R,mixed,7,1888,0.0,1.58
+XLM-R,mostly French,93,1888,0.0,1.43
+XLM-R,all,100,1888,0.0,1.44

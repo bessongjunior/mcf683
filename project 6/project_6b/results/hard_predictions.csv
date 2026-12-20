@@ -1,0 +1,61 @@
+sentence,label,y,tfidf,lstm
+the food no bad at all,positive,1,0,0
+the food no good at all,negative,0,0,0
+dis phone no dey disappoint,positive,1,1,0
+dis phone no dey work,negative,0,0,0
+"e no be small thing, i love am",positive,1,1,1
+i expected it to be great but it was a mess,negative,0,0,0
+i no fit complain,positive,1,0,0
+e no sweet me one bit,negative,0,1,1
+not bad at all,positive,1,0,0
+not good at all,negative,0,0,1
+the movie was not boring,positive,1,0,0
+the movie no be am,negative,0,1,1
+dem no waste my time,positive,1,0,0
+"dem promise heaven, deliver nothing",negative,0,0,0
+"nothing spoil, everything correct",positive,1,0,0
+the thing fine for picture but e spoil same day,negative,0,1,1
+i thought it would be trash but it is sweet,positive,1,1,1
+i no go ever buy am again,negative,0,0,0
+e hard small but e worth am,positive,1,1,1
+nothing good come out from there,negative,0,0,0
+the price high but the thing too good,positive,1,1,1
+"i wanted to love it, but no way",negative,0,1,1
+"before i no like am, now i no fit leave am",positive,1,0,0
+the price small but na waste of money,negative,0,1,1
+"no be lie, this song na fire",positive,1,1,1
+"at first e sweet, now e don vex me",negative,0,0,1
+this one no get wahala at all,positive,1,0,0
+"no be say e bad small, e bad pass",negative,0,0,0
+i no regret say i buy am,positive,1,0,0
+this people no sabi treat customer,negative,0,0,0
+"not the worst, in fact it is very good",positive,1,0,0
+e suppose be fun but na pure stress,negative,0,1,1
+"though dem delay, the service sweet die",positive,1,1,1
+anything but good,negative,0,0,0
+nobody fit talk say e no fine,positive,1,0,1
+i no fit recommend am to my enemy,negative,0,0,1
+e no dey ever fail me,positive,1,0,0
+"dem talk say e strong, e break for my hand",negative,0,0,0
+i no expect am but dem do well,positive,1,0,0
+the only good thing be say e don finish,negative,0,0,0
+the battery no dey finish quick,positive,1,0,0
+so much hype and zero sense,negative,0,0,1
+far from bad,positive,1,0,0
+e never work since the day i buy am,negative,0,0,0
+dem never disappoint me,positive,1,0,1
+"instead of make i happy, na cry i cry",negative,0,0,0
+what looked like a scam turned out to be legit,positive,1,0,0
+the network no gree connect at all,negative,0,0,0
+the guy no be wicked at all,positive,1,0,0
+you call this one service,negative,0,0,0
+i can't say i didn't enjoy it,positive,1,1,1
+far from what dem promise,negative,0,0,0
+"the rain stop before the show, nothing spoil",positive,1,0,0
+i would rather sleep hungry than chop there again,negative,0,0,0
+e be like say e no go work but e work well well,positive,1,0,0
+"no one answer, no refund, nothing",negative,0,0,0
+no single complaint from me,positive,1,0,0
+good luck getting your money back,negative,0,1,1
+sickness no gree hold me again,positive,1,0,0
+"though e look new, e no last",negative,0,1,1

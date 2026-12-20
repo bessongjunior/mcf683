@@ -1,0 +1,19 @@
+,Cameroon (French),count,GloVe (English)
+vendeur,0.003,65,-0.012
+maire,0.003,244,0.054
+médecin,0.006,44,0.026
+ingénieur,0.014,73,0.13
+secrétaire,0.014,764,0.079
+député,0.031,106,0.103
+chauffeur,0.034,35,0.101
+directeur,0.035,905,0.075
+journaliste,0.044,45,0.015
+enseignant,0.047,234,-0.007
+commerçant,0.049,14,0.131
+professeur,0.053,99,0.052
+ministre,0.073,2244,0.077
+avocat,0.082,47,0.064
+agriculteur,0.092,13,0.064
+infirmier,0.095,6,-0.104
+juge,0.106,97,0.055
+policier,0.118,14,0.078

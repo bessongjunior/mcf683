@@ -1,0 +1,7 @@
+model,group,items,accuracy,macro F1,accuracy without neutral
+A,Pidgin / mixed,40,0.6,0.481,0.889
+A,English,40,0.575,0.459,0.852
+A,French,40,0.4,0.319,0.593
+B,Pidgin / mixed,40,0.7,0.701,0.667
+B,English,40,0.925,0.924,0.889
+B,French,40,0.8,0.798,0.852

@@ -1,0 +1,4 @@
+dropout,train loss,validation loss,gap,validation macro F1
+0.0,0.0121,1.0532,1.0411,0.6963
+0.3,0.0168,1.0445,1.0277,0.6963
+0.6,0.0408,1.0556,1.0147,0.718

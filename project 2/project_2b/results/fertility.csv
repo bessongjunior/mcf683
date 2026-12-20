@@ -1,0 +1,5 @@
+tokeniser,fertility,words kept whole %
+Pidgin BPE 1000,1.242,87.121
+Pidgin BPE 4000,1.057,97.014
+Pidgin BPE 8000,1.043,97.782
+XLM-R,1.224,81.318

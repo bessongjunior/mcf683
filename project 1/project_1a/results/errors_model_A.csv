@@ -1,0 +1,58 @@
+id,lang_group,text,gold,pred_A,conf_A,category
+mx08,codeswitch_pidgin,I receive am yesterday for Molyko.,neutral,positive,0.991,neutral not possible
+mx12,codeswitch_pidgin,The screen no be original but e dey manage.,neutral,positive,0.569,neutral not possible
+mx13,codeswitch_pidgin,"Waa, this earphone sweet me too much.",positive,negative,0.998,Pidgin expression
+mx15,codeswitch_pidgin,"Delivery reach today, I go test am tonight.",neutral,negative,0.991,neutral not possible
+mx19,codeswitch_pidgin,My sister like the phone die.,positive,negative,1.0,Pidgin expression
+mx23,codeswitch_pidgin,"No wahala at all, everything correct.",positive,negative,0.982,Pidgin expression
+mx31,codeswitch_pidgin,I buy am for Mile 17 market.,neutral,negative,0.963,neutral not possible
+mx32,codeswitch_pidgin,Wuna di deliver for Kumba?,neutral,negative,0.993,neutral not possible
+mx33,codeswitch_pidgin,C'est le modèle wey get two camera.,neutral,negative,0.982,neutral not possible
+mx34,codeswitch_pidgin,I pay with MoMo yesterday.,neutral,negative,0.949,neutral not possible
+mx35,codeswitch_pidgin,"E dey manage, no too bad no too good.",neutral,positive,0.758,neutral not possible
+mx36,codeswitch_pidgin,"Phone reach today, je vais tester.",neutral,negative,0.986,neutral not possible
+mx37,codeswitch_pidgin,Na the blue one I order.,neutral,negative,0.957,neutral not possible
+mx38,codeswitch_pidgin,Le prix na 85 thousand.,neutral,positive,0.94,neutral not possible
+mx39,codeswitch_pidgin,I never open the box yet.,neutral,negative,0.999,neutral not possible
+mx40,codeswitch_pidgin,Dem say make I come back Monday.,neutral,negative,0.978,neutral not possible
+en03,english,"Delivery was okay, nothing special.",neutral,negative,0.996,neutral not possible
+en05,english,I ordered on Monday and received it on Thursday.,neutral,positive,0.832,neutral not possible
+en09,english,The earphones are fine I guess.,neutral,positive,1.0,neutral not possible
+en10,english,"Wow, another week of waiting. Brilliant service.",negative,positive,1.0,sarcasm
+en11,english,Customer service replied quickly and replaced the cable.,positive,negative,0.996,plain English misread
+en12,english,Product as described.,neutral,positive,0.994,neutral not possible
+en14,english,"Good phone, but the case is too small.",positive,negative,0.998,plain English misread
+en19,english,"Battery lasts all day, exactly what I needed.",positive,negative,0.948,plain English misread
+en32,english,I bought a Tecno Spark last week.,neutral,negative,0.957,neutral not possible
+en33,english,Do you deliver to Limbe?,neutral,negative,0.884,neutral not possible
+en34,english,The phone is black with a 6.5 inch screen.,neutral,negative,0.997,neutral not possible
+en35,english,Delivery took four days.,neutral,negative,0.989,neutral not possible
+en36,english,Payment was by mobile money.,neutral,negative,0.965,neutral not possible
+en37,english,"It's an average phone, does the basics.",neutral,positive,0.991,neutral not possible
+en38,english,Collected my order at the Akwa shop.,neutral,negative,0.997,neutral not possible
+en39,english,"The box contained the phone, a cable and a charger.",neutral,negative,0.97,neutral not possible
+en40,english,"Still testing it, will update later.",neutral,positive,0.954,neutral not possible
+fr01,french,"Téléphone reçu en bon état, je suis très satisfait.",positive,negative,0.964,French not understood
+fr03,french,Livraison correcte.,neutral,positive,0.974,neutral not possible
+fr06,french,Commande reçue hier à Bonanjo.,neutral,positive,0.904,neutral not possible
+fr08,french,"L'écran est rayé, c'est vraiment décevant.",negative,positive,0.824,French not understood
+fr09,french,Le produit correspond à la description.,neutral,positive,0.926,neutral not possible
+fr10,french,"Bravo, encore deux semaines de retard.",negative,positive,0.941,sarcasm
+fr11,french,Le chargeur chauffe un peu mais ça marche.,neutral,positive,0.708,neutral not possible
+fr14,french,"Bon téléphone, mais l'emballage était abîmé.",positive,negative,0.919,French not understood
+fr16,french,"Livraison rapide à Yaoundé, rien à dire.",positive,negative,0.992,French not understood
+fr21,french,"Ils ont remplacé l'écran gratuitement, merci beaucoup.",positive,negative,0.808,French not understood
+fr22,french,"Bonne qualité, conforme à la photo.",positive,negative,0.915,French not understood
+fr25,french,"Le téléphone chauffe énormément, c'est inquiétant.",negative,positive,0.863,French not understood
+fr28,french,Trop cher pour la qualité proposée.,negative,positive,0.748,French not understood
+fr29,french,Le colis est arrivé ouvert et il manquait le chargeur.,negative,positive,0.753,French not understood
+fr31,french,Je ne recommande pas cette boutique.,negative,positive,0.943,French not understood
+fr32,french,J'ai commandé un iPhone 11 reconditionné.,neutral,negative,0.983,neutral not possible
+fr33,french,Livrez-vous à Garoua ?,neutral,negative,0.994,neutral not possible
+fr34,french,Le téléphone est arrivé mardi.,neutral,positive,0.955,neutral not possible
+fr35,french,Paiement effectué par Orange Money.,neutral,negative,0.948,neutral not possible
+fr36,french,"Correct, sans plus.",neutral,positive,0.802,neutral not possible
+fr37,french,Il existe en noir et en bleu.,neutral,positive,0.662,neutral not possible
+fr38,french,"Je l'utilise depuis deux jours, on verra.",neutral,positive,0.898,neutral not possible
+fr39,french,Le prix a changé depuis la semaine dernière.,neutral,positive,0.984,neutral not possible
+fr40,french,Retrait effectué en boutique à Bonamoussadi.,neutral,negative,0.804,neutral not possible
